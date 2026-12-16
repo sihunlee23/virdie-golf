@@ -1,0 +1,78 @@
+# Virdie 자동 검사 (Tools/run_checks.sh 의 ①②와 웹 빌드를 GitHub 에서)
+#   ① 핵심 로직 테스트  — VirdieTests (swift test, macOS)
+#   ② 보안 규칙 테스트  — Firestore 에뮬레이터 (Java + Node, Linux)
+#   ③ 웹 공유 페이지 빌드 — Web (vite build, Linux)
+# 비밀값(secrets)은 쓰지 않음. 실제 Firebase 프로젝트에는 접속하지 않음 (에뮬레이터만).
+# 외부 액션은 태그가 아니라 커밋 SHA 로 고정 (태그가 바뀌어도 같은 코드만 실행).
+name: Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  core-tests:
+    name: ① 핵심 로직 테스트
+    runs-on: macos-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: swift --version
+      - name: swift test
+        working-directory: VirdieTests
+        run: swift test
+
+  rules-tests:
+    name: ② 보안 규칙 테스트
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: Tools/rules-test/package-lock.json
+      - name: npm ci
+        working-directory: Tools/rules-test
+        run: npm ci
+      - name: npm test
+        working-directory: Tools/rules-test
+        run: npm test
+
+  web-build:
+    name: ③ 웹 공유 페이지 빌드
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: Web/package-lock.json
+      - name: npm ci
+        working-directory: Web
+        run: npm ci
+      - name: npm run build
+        working-directory: Web
+        run: npm run build

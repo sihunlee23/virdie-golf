@@ -1,0 +1,15 @@
+{
+  "name": "virdie-rules-test",
+  "private": true,
+  "type": "module",
+  "description": "Virdie Firestore 보안 규칙 자동 테스트 (에뮬레이터)",
+  "scripts": {
+    "pretest": "cp ../../Virdie/Firebase/firestore.rules ./firestore.rules",
+    "test": "firebase emulators:exec --only firestore --project virdie-rules-test \"node rules.test.mjs\""
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "^5.0.2",
+    "firebase": "^12.19.0",
+    "firebase-tools": "^15.38.1"
+  }
+}

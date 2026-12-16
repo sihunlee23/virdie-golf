@@ -1,0 +1,48 @@
+{
+  "fill" : {
+    "solid" : "display-p3:0.11949,0.71053,0.10548,1.00000"
+  },
+  "groups" : [
+    {
+      "layers" : [
+        {
+          "image-name" : "C2_02_flag.svg",
+          "name" : "C2_02_flag",
+          "position" : {
+            "scale" : 1,
+            "translation-in-points" : [
+              110,
+              -18.661633549351905
+            ]
+          }
+        },
+        {
+          "hidden" : false,
+          "image-name" : "C2_01_v.svg",
+          "name" : "C2_01_v",
+          "position" : {
+            "scale" : 1,
+            "translation-in-points" : [
+              21,
+              15
+            ]
+          }
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.3
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "circles" : [
+      "watchOS"
+    ],
+    "squares" : "shared"
+  }
+}

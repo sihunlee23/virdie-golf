@@ -1,0 +1,3778 @@
+[
+  {
+    "id": "yuseong-cc",
+    "name": "유성CC",
+    "aliases": [
+      "유성컨트리클럽",
+      "유성 컨트리클럽",
+      "Yuseong Country Club"
+    ],
+    "region": "대전",
+    "address": "대전 유성구 덕명동",
+    "nines": [
+      {
+        "name": "전반",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 16,
+            "distance": 285
+          },
+          {
+            "par": 5,
+            "hcp": 8,
+            "distance": 451
+          },
+          {
+            "par": 4,
+            "hcp": 4,
+            "distance": 316
+          },
+          {
+            "par": 3,
+            "hcp": 14,
+            "distance": 144
+          },
+          {
+            "par": 4,
+            "hcp": 10,
+            "distance": 304
+          },
+          {
+            "par": 4,
+            "hcp": 6,
+            "distance": 314
+          },
+          {
+            "par": 3,
+            "hcp": 12,
+            "distance": 179
+          },
+          {
+            "par": 4,
+            "hcp": 18,
+            "distance": 312
+          },
+          {
+            "par": 5,
+            "hcp": 2,
+            "distance": 421
+          }
+        ]
+      },
+      {
+        "name": "후반",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 7,
+            "distance": 385
+          },
+          {
+            "par": 5,
+            "hcp": 5,
+            "distance": 544
+          },
+          {
+            "par": 4,
+            "hcp": 11,
+            "distance": 316
+          },
+          {
+            "par": 3,
+            "hcp": 17,
+            "distance": 158
+          },
+          {
+            "par": 5,
+            "hcp": 13,
+            "distance": 466
+          },
+          {
+            "par": 3,
+            "hcp": 9,
+            "distance": null
+          },
+          {
+            "par": 4,
+            "hcp": 3,
+            "distance": 352
+          },
+          {
+            "par": 4,
+            "hcp": 15,
+            "distance": 274
+          },
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": 304
+          }
+        ]
+      }
+    ],
+    "source": "golfpass 스코어카드(화이트 티)",
+    "verified": false
+  },
+  {
+    "id": "daedeok-research-cc",
+    "name": "대덕연구단지CC",
+    "aliases": [
+      "대덕연구단지컨트리클럽",
+      "대덕연구단지 컨트리클럽",
+      "대덕골프클럽",
+      "Daedok Golf Club"
+    ],
+    "region": "대전",
+    "address": "대전 유성구 유성대로1689번길 69",
+    "nines": [
+      {
+        "name": "9홀",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 2,
+            "distance": 320
+          },
+          {
+            "par": 5,
+            "hcp": 6,
+            "distance": 525
+          },
+          {
+            "par": 4,
+            "hcp": 7,
+            "distance": 345
+          },
+          {
+            "par": 4,
+            "hcp": 8,
+            "distance": 240
+          },
+          {
+            "par": 3,
+            "hcp": 5,
+            "distance": 95
+          },
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": 330
+          },
+          {
+            "par": 3,
+            "hcp": 4,
+            "distance": 100
+          },
+          {
+            "par": 5,
+            "hcp": 3,
+            "distance": 505
+          },
+          {
+            "par": 4,
+            "hcp": 9,
+            "distance": 320
+          }
+        ]
+      }
+    ],
+    "source": "golfpass 스코어카드(화이트 티), 한국관광공사 코스안내(9홀 파36)",
+    "verified": false
+  },
+  {
+    "id": "geumsil-daedeok-valley",
+    "name": "금실대덕밸리CC",
+    "aliases": [
+      "금실대덕밸리컨트리클럽",
+      "금실 대덕밸리",
+      "한밀대덕",
+      "Hanmir Daedeok Country Club"
+    ],
+    "region": "대전",
+    "address": "대전 유성구 용산동",
+    "nines": [
+      {
+        "name": "9홀",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 14,
+            "distance": null
+          },
+          {
+            "par": 5,
+            "hcp": 4,
+            "distance": null
+          },
+          {
+            "par": 4,
+            "hcp": 12,
+            "distance": null
+          },
+          {
+            "par": 4,
+            "hcp": 2,
+            "distance": null
+          },
+          {
+            "par": 3,
+            "hcp": 8,
+            "distance": null
+          },
+          {
+            "par": 4,
+            "hcp": 16,
+            "distance": null
+          },
+          {
+            "par": 5,
+            "hcp": 10,
+            "distance": null
+          },
+          {
+            "par": 3,
+            "hcp": 6,
+            "distance": null
+          },
+          {
+            "par": 4,
+            "hcp": 18,
+            "distance": null
+          }
+        ]
+      }
+    ],
+    "source": "golfpass 스코어카드 — 출처 데이터에 불일치가 있어 확인 필요",
+    "verified": false
+  },
+  {
+    "id": "sejong-field-gc",
+    "name": "세종필드GC",
+    "aliases": [
+      "세종필드골프클럽",
+      "세종필드 골프클럽",
+      "세종필드CC",
+      "Sejong Field Golf Club"
+    ],
+    "region": "세종",
+    "address": "세종 정안세종로 1569 (산울동)",
+    "nines": [
+      {
+        "name": "세종",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 9,
+            "distance": 319
+          },
+          {
+            "par": 5,
+            "hcp": 5,
+            "distance": 483
+          },
+          {
+            "par": 4,
+            "hcp": 13,
+            "distance": 315
+          },
+          {
+            "par": 5,
+            "hcp": 3,
+            "distance": 507
+          },
+          {
+            "par": 3,
+            "hcp": 17,
+            "distance": 107
+          },
+          {
+            "par": 4,
+            "hcp": 7,
+            "distance": 341
+          },
+          {
+            "par": 4,
+            "hcp": 11,
+            "distance": 279
+          },
+          {
+            "par": 3,
+            "hcp": 15,
+            "distance": 137
+          },
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": 347
+          }
+        ]
+      },
+      {
+        "name": "행복",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 10,
+            "distance": 311
+          },
+          {
+            "par": 5,
+            "hcp": 6,
+            "distance": 479
+          },
+          {
+            "par": 4,
+            "hcp": 14,
+            "distance": 360
+          },
+          {
+            "par": 4,
+            "hcp": 4,
+            "distance": 321
+          },
+          {
+            "par": 5,
+            "hcp": 18,
+            "distance": 450
+          },
+          {
+            "par": 3,
+            "hcp": 8,
+            "distance": 155
+          },
+          {
+            "par": 4,
+            "hcp": 12,
+            "distance": 285
+          },
+          {
+            "par": 3,
+            "hcp": 16,
+            "distance": 186
+          },
+          {
+            "par": 4,
+            "hcp": 2,
+            "distance": 376
+          }
+        ]
+      }
+    ],
+    "source": "golfpass 스코어카드(화이트 티)",
+    "verified": false
+  },
+  {
+    "id": "ray-castle",
+    "name": "레이캐슬CC",
+    "aliases": [
+      "레이캐슬",
+      "레이캐슬골프앤리조트",
+      "레이캐슬 골프&리조트",
+      "Ray Castle Golf & Resort"
+    ],
+    "region": "세종",
+    "address": "세종특별자치시",
+    "nines": [
+      {
+        "name": "세종",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 17,
+            "distance": 316
+          },
+          {
+            "par": 5,
+            "hcp": 1,
+            "distance": 551
+          },
+          {
+            "par": 3,
+            "hcp": 5,
+            "distance": 210
+          },
+          {
+            "par": 4,
+            "hcp": 7,
+            "distance": 405
+          },
+          {
+            "par": 5,
+            "hcp": 3,
+            "distance": 598
+          },
+          {
+            "par": 4,
+            "hcp": 9,
+            "distance": 350
+          },
+          {
+            "par": 4,
+            "hcp": 13,
+            "distance": 373
+          },
+          {
+            "par": 3,
+            "hcp": 15,
+            "distance": 167
+          },
+          {
+            "par": 4,
+            "hcp": 11,
+            "distance": 385
+          }
+        ]
+      },
+      {
+        "name": "레이",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 18,
+            "distance": 369
+          },
+          {
+            "par": 4,
+            "hcp": 2,
+            "distance": 425
+          },
+          {
+            "par": 5,
+            "hcp": 10,
+            "distance": 491
+          },
+          {
+            "par": 4,
+            "hcp": 4,
+            "distance": 384
+          },
+          {
+            "par": 3,
+            "hcp": 12,
+            "distance": 193
+          },
+          {
+            "par": 5,
+            "hcp": 14,
+            "distance": 480
+          },
+          {
+            "par": 4,
+            "hcp": 8,
+            "distance": 404
+          },
+          {
+            "par": 3,
+            "hcp": 6,
+            "distance": 208
+          },
+          {
+            "par": 4,
+            "hcp": 16,
+            "distance": 384
+          }
+        ]
+      },
+      {
+        "name": "캐슬",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 17,
+            "distance": 353
+          },
+          {
+            "par": 4,
+            "hcp": 13,
+            "distance": 343
+          },
+          {
+            "par": 3,
+            "hcp": 9,
+            "distance": 138
+          },
+          {
+            "par": 5,
+            "hcp": 1,
+            "distance": 515
+          },
+          {
+            "par": 4,
+            "hcp": 11,
+            "distance": 326
+          },
+          {
+            "par": 3,
+            "hcp": 15,
+            "distance": 122
+          },
+          {
+            "par": 4,
+            "hcp": 7,
+            "distance": 320
+          },
+          {
+            "par": 4,
+            "hcp": 5,
+            "distance": 407
+          },
+          {
+            "par": 5,
+            "hcp": 3,
+            "distance": 554
+          }
+        ]
+      }
+    ],
+    "source": "golfpass 스코어카드(화이트 티)",
+    "verified": false
+  },
+  {
+    "id": "sejong-emerson",
+    "name": "세종에머슨CC",
+    "aliases": [
+      "세종에머슨컨트리클럽",
+      "세종 에머슨",
+      "에머슨CC",
+      "Sejong Emerson Country Club"
+    ],
+    "region": "세종",
+    "address": "세종특별자치시",
+    "nines": [
+      {
+        "name": "레이크",
+        "holes": [
+          {
+            "par": 5,
+            "hcp": 15,
+            "distance": 473
+          },
+          {
+            "par": 4,
+            "hcp": 11,
+            "distance": 370
+          },
+          {
+            "par": 3,
+            "hcp": 3,
+            "distance": 120
+          },
+          {
+            "par": 4,
+            "hcp": 9,
+            "distance": 363
+          },
+          {
+            "par": 4,
+            "hcp": 7,
+            "distance": 323
+          },
+          {
+            "par": 4,
+            "hcp": 17,
+            "distance": 290
+          },
+          {
+            "par": 3,
+            "hcp": 1,
+            "distance": 160
+          },
+          {
+            "par": 4,
+            "hcp": 13,
+            "distance": 290
+          },
+          {
+            "par": 5,
+            "hcp": 5,
+            "distance": 426
+          }
+        ]
+      },
+      {
+        "name": "밸리",
+        "holes": [
+          {
+            "par": 5,
+            "hcp": 18,
+            "distance": null
+          },
+          {
+            "par": 3,
+            "hcp": 6,
+            "distance": null
+          },
+          {
+            "par": 4,
+            "hcp": 10,
+            "distance": null
+          },
+          {
+            "par": 4,
+            "hcp": 14,
+            "distance": null
+          },
+          {
+            "par": 3,
+            "hcp": 12,
+            "distance": null
+          },
+          {
+            "par": 4,
+            "hcp": 16,
+            "distance": null
+          },
+          {
+            "par": 4,
+            "hcp": 4,
+            "distance": null
+          },
+          {
+            "par": 4,
+            "hcp": 2,
+            "distance": null
+          },
+          {
+            "par": 5,
+            "hcp": 8,
+            "distance": null
+          }
+        ]
+      },
+      {
+        "name": "마운틴",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 3,
+            "distance": 377
+          },
+          {
+            "par": 5,
+            "hcp": 5,
+            "distance": 507
+          },
+          {
+            "par": 3,
+            "hcp": 13,
+            "distance": 178
+          },
+          {
+            "par": 4,
+            "hcp": 15,
+            "distance": 326
+          },
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": 397
+          },
+          {
+            "par": 3,
+            "hcp": 11,
+            "distance": 146
+          },
+          {
+            "par": 4,
+            "hcp": 7,
+            "distance": 335
+          },
+          {
+            "par": 4,
+            "hcp": 9,
+            "distance": 369
+          },
+          {
+            "par": 5,
+            "hcp": 17,
+            "distance": 451
+          }
+        ]
+      }
+    ],
+    "source": "golfpass·Hole19 스코어카드 (밸리 코스 거리 없음)",
+    "verified": false
+  },
+  {
+    "id": "serenity-cc",
+    "name": "세레니티CC",
+    "aliases": [
+      "세레니티컨트리클럽",
+      "세레니티 컨트리클럽",
+      "실크리버CC",
+      "실크리버컨트리클럽",
+      "Serenity Country Club"
+    ],
+    "region": "충북 청주",
+    "address": "충북 청주시 남이면 (구 실크리버CC)",
+    "nines": [
+      {
+        "name": "실크",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 14,
+            "distance": 343
+          },
+          {
+            "par": 4,
+            "hcp": 6,
+            "distance": 326
+          },
+          {
+            "par": 3,
+            "hcp": 11,
+            "distance": 157
+          },
+          {
+            "par": 5,
+            "hcp": 8,
+            "distance": 435
+          },
+          {
+            "par": 4,
+            "hcp": 7,
+            "distance": 328
+          },
+          {
+            "par": 5,
+            "hcp": 5,
+            "distance": 492
+          },
+          {
+            "par": 3,
+            "hcp": 18,
+            "distance": 118
+          },
+          {
+            "par": 4,
+            "hcp": 2,
+            "distance": 363
+          },
+          {
+            "par": 4,
+            "hcp": 12,
+            "distance": 351
+          }
+        ]
+      },
+      {
+        "name": "리버",
+        "holes": [
+          {
+            "par": 5,
+            "hcp": 16,
+            "distance": 425
+          },
+          {
+            "par": 4,
+            "hcp": 10,
+            "distance": 306
+          },
+          {
+            "par": 4,
+            "hcp": 3,
+            "distance": 386
+          },
+          {
+            "par": 4,
+            "hcp": 4,
+            "distance": 331
+          },
+          {
+            "par": 4,
+            "hcp": 9,
+            "distance": 316
+          },
+          {
+            "par": 3,
+            "hcp": 13,
+            "distance": 158
+          },
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": 361
+          },
+          {
+            "par": 3,
+            "hcp": 15,
+            "distance": 150
+          },
+          {
+            "par": 5,
+            "hcp": 17,
+            "distance": 466
+          }
+        ]
+      },
+      {
+        "name": "블루",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 17,
+            "distance": 263
+          },
+          {
+            "par": 5,
+            "hcp": 6,
+            "distance": 467
+          },
+          {
+            "par": 3,
+            "hcp": 14,
+            "distance": 108
+          },
+          {
+            "par": 4,
+            "hcp": 5,
+            "distance": 357
+          },
+          {
+            "par": 4,
+            "hcp": 10,
+            "distance": 323
+          },
+          {
+            "par": 3,
+            "hcp": 15,
+            "distance": 150
+          },
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": 329
+          },
+          {
+            "par": 4,
+            "hcp": 11,
+            "distance": 293
+          },
+          {
+            "par": 5,
+            "hcp": 16,
+            "distance": 505
+          }
+        ]
+      }
+    ],
+    "source": "golfpass 스코어카드(화이트 티)",
+    "verified": false
+  },
+  {
+    "id": "princess-gc",
+    "name": "프린세스GC",
+    "aliases": [
+      "프린세스골프클럽",
+      "프린세스 골프클럽",
+      "프린세스CC",
+      "Princess Golf Club"
+    ],
+    "region": "충남 공주",
+    "address": "충남 공주시 정안면 방자들길 81-50",
+    "nines": [
+      {
+        "name": "파인",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 9,
+            "distance": null
+          },
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": null
+          },
+          {
+            "par": 4,
+            "hcp": 3,
+            "distance": null
+          },
+          {
+            "par": 3,
+            "hcp": 5,
+            "distance": null
+          },
+          {
+            "par": 5,
+            "hcp": 7,
+            "distance": null
+          },
+          {
+            "par": 4,
+            "hcp": 15,
+            "distance": null
+          },
+          {
+            "par": 5,
+            "hcp": 11,
+            "distance": null
+          },
+          {
+            "par": 3,
+            "hcp": 17,
+            "distance": null
+          },
+          {
+            "par": 4,
+            "hcp": 13,
+            "distance": null
+          }
+        ]
+      },
+      {
+        "name": "밸리",
+        "holes": [
+          {
+            "par": 5,
+            "hcp": 6,
+            "distance": null
+          },
+          {
+            "par": 3,
+            "hcp": 14,
+            "distance": null
+          },
+          {
+            "par": 4,
+            "hcp": 4,
+            "distance": null
+          },
+          {
+            "par": 3,
+            "hcp": 12,
+            "distance": null
+          },
+          {
+            "par": 5,
+            "hcp": 2,
+            "distance": null
+          },
+          {
+            "par": 4,
+            "hcp": 10,
+            "distance": null
+          },
+          {
+            "par": 3,
+            "hcp": 8,
+            "distance": null
+          },
+          {
+            "par": 5,
+            "hcp": 18,
+            "distance": null
+          },
+          {
+            "par": 4,
+            "hcp": 16,
+            "distance": null
+          }
+        ]
+      }
+    ],
+    "source": "Hole19 스코어카드 (거리 단위가 출처마다 달라 비워 둠)",
+    "verified": false
+  },
+  {
+    "id": "gold-river-cc",
+    "name": "골드리버CC",
+    "aliases": [
+      "골드리버컨트리클럽",
+      "골드리버 컨트리클럽",
+      "Gold River Country Club"
+    ],
+    "region": "충남 공주",
+    "address": "충남 공주시",
+    "nines": [
+      {
+        "name": "9홀",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 5,
+            "distance": 285
+          },
+          {
+            "par": 4,
+            "hcp": 9,
+            "distance": 171
+          },
+          {
+            "par": 3,
+            "hcp": 8,
+            "distance": 82
+          },
+          {
+            "par": 4,
+            "hcp": 4,
+            "distance": 235
+          },
+          {
+            "par": 5,
+            "hcp": 2,
+            "distance": 411
+          },
+          {
+            "par": 5,
+            "hcp": 1,
+            "distance": 475
+          },
+          {
+            "par": 4,
+            "hcp": 6,
+            "distance": 240
+          },
+          {
+            "par": 3,
+            "hcp": 7,
+            "distance": 93
+          },
+          {
+            "par": 4,
+            "hcp": 3,
+            "distance": 249
+          }
+        ]
+      }
+    ],
+    "source": "Hole19 스코어카드",
+    "verified": false
+  },
+  {
+    "id": "ochang-edinburgh",
+    "name": "오창에딘버러CC",
+    "aliases": [
+      "에딘버러CC",
+      "오창 에딘버러",
+      "에딘버러컨트리클럽",
+      "Ochang Edinburgh Country Club"
+    ],
+    "region": "충북 청주",
+    "address": "충북 청주시 청원구 오창읍",
+    "nines": [
+      {
+        "name": "9홀",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 6,
+            "distance": null
+          },
+          {
+            "par": 3,
+            "hcp": 9,
+            "distance": null
+          },
+          {
+            "par": 5,
+            "hcp": 5,
+            "distance": null
+          },
+          {
+            "par": 4,
+            "hcp": 4,
+            "distance": null
+          },
+          {
+            "par": 4,
+            "hcp": 3,
+            "distance": null
+          },
+          {
+            "par": 5,
+            "hcp": 8,
+            "distance": null
+          },
+          {
+            "par": 3,
+            "hcp": 7,
+            "distance": null
+          },
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": null
+          },
+          {
+            "par": 4,
+            "hcp": 2,
+            "distance": null
+          }
+        ]
+      }
+    ],
+    "source": "Hole19 스코어카드",
+    "verified": false
+  },
+  {
+    "id": "baekje-cc",
+    "name": "백제CC",
+    "aliases": [
+      "백제컨트리클럽",
+      "백제 컨트리클럽",
+      "부여백제CC",
+      "Baekje Country Club"
+    ],
+    "region": "충남 부여",
+    "address": "충남 부여군 은산면 충절로 3734-82",
+    "nines": [
+      {
+        "name": "웅진",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 7,
+            "distance": null
+          },
+          {
+            "par": 3,
+            "hcp": 5,
+            "distance": null
+          },
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": null
+          },
+          {
+            "par": 4,
+            "hcp": 13,
+            "distance": null
+          },
+          {
+            "par": 5,
+            "hcp": 9,
+            "distance": null
+          },
+          {
+            "par": 3,
+            "hcp": 15,
+            "distance": null
+          },
+          {
+            "par": 4,
+            "hcp": 17,
+            "distance": null
+          },
+          {
+            "par": 5,
+            "hcp": 3,
+            "distance": null
+          },
+          {
+            "par": 4,
+            "hcp": 11,
+            "distance": null
+          }
+        ]
+      },
+      {
+        "name": "사비",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 8,
+            "distance": 335
+          },
+          {
+            "par": 5,
+            "hcp": 6,
+            "distance": 450
+          },
+          {
+            "par": 4,
+            "hcp": 2,
+            "distance": 330
+          },
+          {
+            "par": 3,
+            "hcp": 14,
+            "distance": 120
+          },
+          {
+            "par": 4,
+            "hcp": 10,
+            "distance": 350
+          },
+          {
+            "par": 4,
+            "hcp": 16,
+            "distance": 275
+          },
+          {
+            "par": 4,
+            "hcp": 18,
+            "distance": 330
+          },
+          {
+            "par": 3,
+            "hcp": 4,
+            "distance": 155
+          },
+          {
+            "par": 5,
+            "hcp": 12,
+            "distance": 435
+          }
+        ]
+      },
+      {
+        "name": "한성",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 11,
+            "distance": null
+          },
+          {
+            "par": 4,
+            "hcp": 5,
+            "distance": null
+          },
+          {
+            "par": 3,
+            "hcp": 15,
+            "distance": null
+          },
+          {
+            "par": 5,
+            "hcp": 3,
+            "distance": null
+          },
+          {
+            "par": 4,
+            "hcp": 13,
+            "distance": null
+          },
+          {
+            "par": 3,
+            "hcp": 17,
+            "distance": null
+          },
+          {
+            "par": 5,
+            "hcp": 1,
+            "distance": null
+          },
+          {
+            "par": 4,
+            "hcp": 9,
+            "distance": null
+          },
+          {
+            "par": 4,
+            "hcp": 7,
+            "distance": null
+          }
+        ]
+      }
+    ],
+    "source": "golfpass·Hole19 스코어카드 (웅진·한성 코스 거리는 출처 단위가 불확실해 비워 둠)",
+    "verified": false
+  },
+  {
+    "id": "woojeong-hills",
+    "name": "우정힐스CC",
+    "aliases": [
+      "우정힐스",
+      "우정힐스컨트리클럽",
+      "Woo Jeong Hills Country Club"
+    ],
+    "region": "충남 천안",
+    "address": "충남 천안시 동남구 목천읍",
+    "latitude": 36.7673,
+    "longitude": 127.2197,
+    "nines": [
+      {
+        "name": "OUT",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 15,
+            "distance": 358
+          },
+          {
+            "par": 4,
+            "hcp": 3,
+            "distance": 359
+          },
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": 386
+          },
+          {
+            "par": 3,
+            "hcp": 17,
+            "distance": 141
+          },
+          {
+            "par": 5,
+            "hcp": 7,
+            "distance": 458
+          },
+          {
+            "par": 4,
+            "hcp": 9,
+            "distance": 291
+          },
+          {
+            "par": 3,
+            "hcp": 13,
+            "distance": 182
+          },
+          {
+            "par": 5,
+            "hcp": 5,
+            "distance": 472
+          },
+          {
+            "par": 4,
+            "hcp": 11,
+            "distance": 379
+          }
+        ]
+      },
+      {
+        "name": "IN",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 10,
+            "distance": 374
+          },
+          {
+            "par": 5,
+            "hcp": 2,
+            "distance": 433
+          },
+          {
+            "par": 4,
+            "hcp": 6,
+            "distance": 293
+          },
+          {
+            "par": 3,
+            "hcp": 18,
+            "distance": 149
+          },
+          {
+            "par": 4,
+            "hcp": 12,
+            "distance": 367
+          },
+          {
+            "par": 4,
+            "hcp": 16,
+            "distance": 321
+          },
+          {
+            "par": 3,
+            "hcp": 14,
+            "distance": 185
+          },
+          {
+            "par": 4,
+            "hcp": 4,
+            "distance": 400
+          },
+          {
+            "par": 5,
+            "hcp": 8,
+            "distance": 486
+          }
+        ]
+      }
+    ],
+    "source": "golfpass 스코어카드 (White)",
+    "verified": false
+  },
+  {
+    "id": "edinburgh-geumsan",
+    "name": "에딘버러CC",
+    "aliases": [
+      "에딘버러컨트리클럽",
+      "에딘버러 금산",
+      "금산 에딘버러",
+      "Edinburgh Country Club"
+    ],
+    "region": "충남 금산",
+    "address": "충남 금산군 추부면",
+    "latitude": 36.1538,
+    "longitude": 127.3282,
+    "nines": [
+      {
+        "name": "OUT",
+        "holes": [
+          {
+            "par": 5,
+            "hcp": 15,
+            "distance": 445
+          },
+          {
+            "par": 4,
+            "hcp": 7,
+            "distance": 326
+          },
+          {
+            "par": 4,
+            "hcp": 3,
+            "distance": 319
+          },
+          {
+            "par": 3,
+            "hcp": 5,
+            "distance": 124
+          },
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": 349
+          },
+          {
+            "par": 4,
+            "hcp": 11,
+            "distance": 320
+          },
+          {
+            "par": 3,
+            "hcp": 17,
+            "distance": 115
+          },
+          {
+            "par": 4,
+            "hcp": 13,
+            "distance": 307
+          },
+          {
+            "par": 5,
+            "hcp": 9,
+            "distance": 439
+          }
+        ]
+      },
+      {
+        "name": "IN",
+        "holes": [
+          {
+            "par": 5,
+            "hcp": 16,
+            "distance": 409
+          },
+          {
+            "par": 3,
+            "hcp": 14,
+            "distance": 145
+          },
+          {
+            "par": 4,
+            "hcp": 18,
+            "distance": 285
+          },
+          {
+            "par": 4,
+            "hcp": 2,
+            "distance": 329
+          },
+          {
+            "par": 5,
+            "hcp": 8,
+            "distance": 474
+          },
+          {
+            "par": 4,
+            "hcp": 10,
+            "distance": 318
+          },
+          {
+            "par": 4,
+            "hcp": 12,
+            "distance": 303
+          },
+          {
+            "par": 3,
+            "hcp": 6,
+            "distance": 166
+          },
+          {
+            "par": 4,
+            "hcp": 4,
+            "distance": 359
+          }
+        ]
+      }
+    ],
+    "source": "golfpass 스코어카드 (Regular)",
+    "verified": false
+  },
+  {
+    "id": "kingsdale-gc",
+    "name": "킹스데일GC",
+    "aliases": [
+      "킹스데일",
+      "킹스데일골프클럽",
+      "킹스데일CC",
+      "Kingsdale Golf Club"
+    ],
+    "region": "충북 충주",
+    "address": "충북 충주시",
+    "latitude": 37.0191,
+    "longitude": 127.8141,
+    "nines": [
+      {
+        "name": "OUT",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 13,
+            "distance": 389
+          },
+          {
+            "par": 4,
+            "hcp": 11,
+            "distance": 331
+          },
+          {
+            "par": 3,
+            "hcp": 15,
+            "distance": 165
+          },
+          {
+            "par": 4,
+            "hcp": 5,
+            "distance": 315
+          },
+          {
+            "par": 4,
+            "hcp": 17,
+            "distance": 375
+          },
+          {
+            "par": 5,
+            "hcp": 1,
+            "distance": 535
+          },
+          {
+            "par": 4,
+            "hcp": 3,
+            "distance": 313
+          },
+          {
+            "par": 3,
+            "hcp": 9,
+            "distance": 145
+          },
+          {
+            "par": 5,
+            "hcp": 7,
+            "distance": 468
+          }
+        ]
+      },
+      {
+        "name": "IN",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 18,
+            "distance": 323
+          },
+          {
+            "par": 5,
+            "hcp": 10,
+            "distance": 441
+          },
+          {
+            "par": 4,
+            "hcp": 4,
+            "distance": 357
+          },
+          {
+            "par": 3,
+            "hcp": 12,
+            "distance": 157
+          },
+          {
+            "par": 4,
+            "hcp": 8,
+            "distance": 342
+          },
+          {
+            "par": 3,
+            "hcp": 6,
+            "distance": 140
+          },
+          {
+            "par": 4,
+            "hcp": 2,
+            "distance": 326
+          },
+          {
+            "par": 4,
+            "hcp": 16,
+            "distance": 352
+          },
+          {
+            "par": 5,
+            "hcp": 14,
+            "distance": 472
+          }
+        ]
+      }
+    ],
+    "source": "golfpass 스코어카드 (White)",
+    "verified": false
+  },
+  {
+    "id": "cheonan-sangnok",
+    "name": "천안상록CC",
+    "aliases": [
+      "천안상록",
+      "상록CC",
+      "천안상록골프장",
+      "Cheonan Sangnok Country Club"
+    ],
+    "region": "충남 천안",
+    "address": "충남 천안시 동남구",
+    "latitude": 36.743,
+    "longitude": 127.2813,
+    "nines": [
+      {
+        "name": "남",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 3,
+            "distance": 377
+          },
+          {
+            "par": 4,
+            "hcp": 2,
+            "distance": 364
+          },
+          {
+            "par": 5,
+            "hcp": 5,
+            "distance": 487
+          },
+          {
+            "par": 3,
+            "hcp": 6,
+            "distance": 190
+          },
+          {
+            "par": 4,
+            "hcp": 8,
+            "distance": 333
+          },
+          {
+            "par": 4,
+            "hcp": 4,
+            "distance": 361
+          },
+          {
+            "par": 5,
+            "hcp": 7,
+            "distance": 474
+          },
+          {
+            "par": 3,
+            "hcp": 9,
+            "distance": 158
+          },
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": 382
+          }
+        ]
+      },
+      {
+        "name": "중",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 5,
+            "distance": 367
+          },
+          {
+            "par": 5,
+            "hcp": 8,
+            "distance": 470
+          },
+          {
+            "par": 3,
+            "hcp": 9,
+            "distance": 155
+          },
+          {
+            "par": 4,
+            "hcp": 3,
+            "distance": 375
+          },
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": 363
+          },
+          {
+            "par": 3,
+            "hcp": 7,
+            "distance": 188
+          },
+          {
+            "par": 4,
+            "hcp": 2,
+            "distance": 372
+          },
+          {
+            "par": 5,
+            "hcp": 6,
+            "distance": 484
+          },
+          {
+            "par": 4,
+            "hcp": 4,
+            "distance": 391
+          }
+        ]
+      },
+      {
+        "name": "동",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 9,
+            "distance": 335
+          },
+          {
+            "par": 4,
+            "hcp": 8,
+            "distance": 328
+          },
+          {
+            "par": 4,
+            "hcp": 6,
+            "distance": 345
+          },
+          {
+            "par": 3,
+            "hcp": 7,
+            "distance": 166
+          },
+          {
+            "par": 5,
+            "hcp": 2,
+            "distance": 540
+          },
+          {
+            "par": 3,
+            "hcp": 5,
+            "distance": 165
+          },
+          {
+            "par": 4,
+            "hcp": 3,
+            "distance": 344
+          },
+          {
+            "par": 5,
+            "hcp": 4,
+            "distance": 485
+          },
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": 346
+          }
+        ]
+      }
+    ],
+    "source": "golfify 스코어카드 (Regular, m)",
+    "verified": false
+  },
+  {
+    "id": "lotte-skyhill-buyeo",
+    "name": "롯데스카이힐부여CC",
+    "aliases": [
+      "롯데스카이힐부여",
+      "롯데스카이힐",
+      "스카이힐부여",
+      "Lotte Skyhill Buyeo Country Club"
+    ],
+    "region": "충남 부여",
+    "address": "충남 부여군 규암면",
+    "latitude": 36.3064,
+    "longitude": 126.9087,
+    "nines": [
+      {
+        "name": "스카이",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 3,
+            "distance": 361
+          },
+          {
+            "par": 4,
+            "hcp": 8,
+            "distance": 366
+          },
+          {
+            "par": 4,
+            "hcp": 7,
+            "distance": 343
+          },
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": 389
+          },
+          {
+            "par": 3,
+            "hcp": 5,
+            "distance": 174
+          },
+          {
+            "par": 5,
+            "hcp": 6,
+            "distance": 487
+          },
+          {
+            "par": 4,
+            "hcp": 4,
+            "distance": 330
+          },
+          {
+            "par": 3,
+            "hcp": 9,
+            "distance": 160
+          },
+          {
+            "par": 5,
+            "hcp": 2,
+            "distance": 477
+          }
+        ]
+      },
+      {
+        "name": "힐",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 6,
+            "distance": 334
+          },
+          {
+            "par": 4,
+            "hcp": 7,
+            "distance": 355
+          },
+          {
+            "par": 3,
+            "hcp": 8,
+            "distance": 135
+          },
+          {
+            "par": 5,
+            "hcp": 2,
+            "distance": 488
+          },
+          {
+            "par": 4,
+            "hcp": 9,
+            "distance": 269
+          },
+          {
+            "par": 3,
+            "hcp": 4,
+            "distance": 144
+          },
+          {
+            "par": 5,
+            "hcp": 5,
+            "distance": 509
+          },
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": 384
+          },
+          {
+            "par": 4,
+            "hcp": 3,
+            "distance": 326
+          }
+        ]
+      }
+    ],
+    "source": "golfify 스코어카드 (White, 단위 미확인-m로 가정)",
+    "verified": false
+  },
+  {
+    "id": "golden-bay",
+    "name": "골든베이골프&리조트",
+    "aliases": [
+      "골든베이",
+      "골든베이GC",
+      "골든베이CC",
+      "Golden Bay Golf Resort"
+    ],
+    "region": "충남 태안",
+    "address": "충남 태안군 근흥면",
+    "latitude": 36.707,
+    "longitude": 126.1729,
+    "nines": [
+      {
+        "name": "마운틴",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 15,
+            "distance": 271
+          },
+          {
+            "par": 3,
+            "hcp": 17,
+            "distance": 106
+          },
+          {
+            "par": 5,
+            "hcp": 7,
+            "distance": 478
+          },
+          {
+            "par": 4,
+            "hcp": 11,
+            "distance": 353
+          },
+          {
+            "par": 3,
+            "hcp": 3,
+            "distance": 133
+          },
+          {
+            "par": 4,
+            "hcp": 13,
+            "distance": 305
+          },
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": 316
+          },
+          {
+            "par": 4,
+            "hcp": 9,
+            "distance": 316
+          },
+          {
+            "par": 5,
+            "hcp": 5,
+            "distance": 514
+          }
+        ]
+      },
+      {
+        "name": "오션",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 9,
+            "distance": 331
+          },
+          {
+            "par": 3,
+            "hcp": 11,
+            "distance": 97
+          },
+          {
+            "par": 4,
+            "hcp": 5,
+            "distance": 219
+          },
+          {
+            "par": 5,
+            "hcp": 7,
+            "distance": 454
+          },
+          {
+            "par": 4,
+            "hcp": 3,
+            "distance": 268
+          },
+          {
+            "par": 4,
+            "hcp": 13,
+            "distance": 295
+          },
+          {
+            "par": 5,
+            "hcp": 17,
+            "distance": 450
+          },
+          {
+            "par": 3,
+            "hcp": 15,
+            "distance": 158
+          },
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": 233
+          }
+        ]
+      },
+      {
+        "name": "밸리",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 8,
+            "distance": 312
+          },
+          {
+            "par": 4,
+            "hcp": 9,
+            "distance": 294
+          },
+          {
+            "par": 3,
+            "hcp": 4,
+            "distance": 166
+          },
+          {
+            "par": 4,
+            "hcp": 6,
+            "distance": 309
+          },
+          {
+            "par": 5,
+            "hcp": 2,
+            "distance": 455
+          },
+          {
+            "par": 4,
+            "hcp": 7,
+            "distance": 245
+          },
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": 308
+          },
+          {
+            "par": 3,
+            "hcp": 5,
+            "distance": 154
+          },
+          {
+            "par": 5,
+            "hcp": 3,
+            "distance": 547
+          }
+        ]
+      }
+    ],
+    "source": "golfpass·golfingrecord 스코어카드 (White)",
+    "verified": false
+  },
+  {
+    "id": "cygnus-cc",
+    "name": "시그너스CC",
+    "aliases": [
+      "시그너스",
+      "시그너스컨트리클럽",
+      "Cygnus Country Club"
+    ],
+    "region": "충북 충주",
+    "address": "충북 충주시 앙성면",
+    "nines": [
+      {
+        "name": "실크",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 13,
+            "distance": 325
+          },
+          {
+            "par": 5,
+            "hcp": 9,
+            "distance": 450
+          },
+          {
+            "par": 4,
+            "hcp": 3,
+            "distance": 336
+          },
+          {
+            "par": 5,
+            "hcp": 11,
+            "distance": 433
+          },
+          {
+            "par": 3,
+            "hcp": 7,
+            "distance": 158
+          },
+          {
+            "par": 4,
+            "hcp": 17,
+            "distance": 272
+          },
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": 375
+          },
+          {
+            "par": 3,
+            "hcp": 5,
+            "distance": 146
+          },
+          {
+            "par": 4,
+            "hcp": 15,
+            "distance": 294
+          }
+        ]
+      },
+      {
+        "name": "코튼",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 13,
+            "distance": 335
+          },
+          {
+            "par": 5,
+            "hcp": 9,
+            "distance": 490
+          },
+          {
+            "par": 3,
+            "hcp": 3,
+            "distance": 160
+          },
+          {
+            "par": 4,
+            "hcp": 11,
+            "distance": 370
+          },
+          {
+            "par": 4,
+            "hcp": 7,
+            "distance": 405
+          },
+          {
+            "par": 3,
+            "hcp": 17,
+            "distance": 145
+          },
+          {
+            "par": 5,
+            "hcp": 1,
+            "distance": 515
+          },
+          {
+            "par": 4,
+            "hcp": 5,
+            "distance": 410
+          },
+          {
+            "par": 4,
+            "hcp": 15,
+            "distance": 355
+          }
+        ]
+      },
+      {
+        "name": "라미",
+        "holes": [
+          {
+            "par": 5,
+            "hcp": 9,
+            "distance": 510
+          },
+          {
+            "par": 4,
+            "hcp": 5,
+            "distance": 360
+          },
+          {
+            "par": 4,
+            "hcp": 15,
+            "distance": 305
+          },
+          {
+            "par": 3,
+            "hcp": 13,
+            "distance": 145
+          },
+          {
+            "par": 5,
+            "hcp": 3,
+            "distance": 480
+          },
+          {
+            "par": 4,
+            "hcp": 17,
+            "distance": 340
+          },
+          {
+            "par": 3,
+            "hcp": 7,
+            "distance": 120
+          },
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": 325
+          },
+          {
+            "par": 4,
+            "hcp": 11,
+            "distance": 385
+          }
+        ]
+      }
+    ],
+    "source": "golfpass 스코어카드 (White)",
+    "verified": false
+  },
+  {
+    "id": "dogo-cc",
+    "name": "도고CC",
+    "aliases": [
+      "도고",
+      "도고칸트리구락부",
+      "도고컨트리클럽",
+      "Dogo Country Club"
+    ],
+    "region": "충남 아산",
+    "address": "충남 아산시 선장면",
+    "latitude": 36.7788,
+    "longitude": 126.8903,
+    "nines": [
+      {
+        "name": "OUT",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 7,
+            "distance": 378
+          },
+          {
+            "par": 4,
+            "hcp": 13,
+            "distance": 357
+          },
+          {
+            "par": 5,
+            "hcp": 3,
+            "distance": 519
+          },
+          {
+            "par": 3,
+            "hcp": 9,
+            "distance": 163
+          },
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": 400
+          },
+          {
+            "par": 5,
+            "hcp": 5,
+            "distance": 497
+          },
+          {
+            "par": 4,
+            "hcp": 11,
+            "distance": 349
+          },
+          {
+            "par": 3,
+            "hcp": 17,
+            "distance": 146
+          },
+          {
+            "par": 4,
+            "hcp": 15,
+            "distance": 330
+          }
+        ]
+      },
+      {
+        "name": "IN",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 14,
+            "distance": 374
+          },
+          {
+            "par": 3,
+            "hcp": 18,
+            "distance": 148
+          },
+          {
+            "par": 4,
+            "hcp": 16,
+            "distance": 312
+          },
+          {
+            "par": 5,
+            "hcp": 2,
+            "distance": 538
+          },
+          {
+            "par": 4,
+            "hcp": 6,
+            "distance": 388
+          },
+          {
+            "par": 4,
+            "hcp": 4,
+            "distance": 323
+          },
+          {
+            "par": 3,
+            "hcp": 12,
+            "distance": 168
+          },
+          {
+            "par": 4,
+            "hcp": 8,
+            "distance": 378
+          },
+          {
+            "par": 5,
+            "hcp": 10,
+            "distance": 454
+          }
+        ]
+      }
+    ],
+    "source": "golfpass 스코어카드 (Regular)",
+    "verified": false
+  },
+  {
+    "id": "grand-cc",
+    "name": "그랜드CC",
+    "aliases": [
+      "그랜드",
+      "그랜드컨트리클럽",
+      "청주 그랜드",
+      "Grand Country Club"
+    ],
+    "region": "충북 청주",
+    "address": "충북 청주시 청원구",
+    "latitude": 36.7214,
+    "longitude": 127.3793,
+    "nines": [
+      {
+        "name": "동",
+        "holes": [
+          {
+            "par": 5,
+            "hcp": 15,
+            "distance": 496
+          },
+          {
+            "par": 4,
+            "hcp": 5,
+            "distance": 330
+          },
+          {
+            "par": 4,
+            "hcp": 17,
+            "distance": 309
+          },
+          {
+            "par": 3,
+            "hcp": 9,
+            "distance": 154
+          },
+          {
+            "par": 4,
+            "hcp": 7,
+            "distance": 319
+          },
+          {
+            "par": 3,
+            "hcp": 13,
+            "distance": 130
+          },
+          {
+            "par": 5,
+            "hcp": 11,
+            "distance": 446
+          },
+          {
+            "par": 4,
+            "hcp": 3,
+            "distance": 339
+          },
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": 361
+          }
+        ]
+      },
+      {
+        "name": "서",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 3,
+            "distance": 349
+          },
+          {
+            "par": 3,
+            "hcp": 9,
+            "distance": 112
+          },
+          {
+            "par": 5,
+            "hcp": 8,
+            "distance": 460
+          },
+          {
+            "par": 4,
+            "hcp": 5,
+            "distance": 343
+          },
+          {
+            "par": 4,
+            "hcp": 4,
+            "distance": 300
+          },
+          {
+            "par": 5,
+            "hcp": 1,
+            "distance": 516
+          },
+          {
+            "par": 4,
+            "hcp": 6,
+            "distance": 311
+          },
+          {
+            "par": 3,
+            "hcp": 2,
+            "distance": 170
+          },
+          {
+            "par": 4,
+            "hcp": 7,
+            "distance": 314
+          }
+        ]
+      },
+      {
+        "name": "남",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 4,
+            "distance": 335
+          },
+          {
+            "par": 4,
+            "hcp": 7,
+            "distance": 299
+          },
+          {
+            "par": 5,
+            "hcp": 9,
+            "distance": 421
+          },
+          {
+            "par": 3,
+            "hcp": 8,
+            "distance": 125
+          },
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": 367
+          },
+          {
+            "par": 4,
+            "hcp": 2,
+            "distance": 348
+          },
+          {
+            "par": 3,
+            "hcp": 5,
+            "distance": 147
+          },
+          {
+            "par": 5,
+            "hcp": 3,
+            "distance": 470
+          },
+          {
+            "par": 4,
+            "hcp": 6,
+            "distance": 321
+          }
+        ]
+      }
+    ],
+    "source": "golfpass·golfingrecord 스코어카드 (White)",
+    "verified": false
+  },
+  {
+    "id": "tgv-cc",
+    "name": "떼제베CC",
+    "aliases": [
+      "떼제베",
+      "TGV CC",
+      "TGV컨트리클럽",
+      "떼제베컨트리클럽"
+    ],
+    "region": "충북 청주",
+    "address": "충북 청주시",
+    "latitude": 36.666,
+    "longitude": 127.3217,
+    "nines": [
+      {
+        "name": "동",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 9,
+            "distance": 339
+          },
+          {
+            "par": 5,
+            "hcp": 5,
+            "distance": 484
+          },
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": 396
+          },
+          {
+            "par": 3,
+            "hcp": 11,
+            "distance": 153
+          },
+          {
+            "par": 4,
+            "hcp": 7,
+            "distance": 337
+          },
+          {
+            "par": 5,
+            "hcp": 17,
+            "distance": 441
+          },
+          {
+            "par": 3,
+            "hcp": 13,
+            "distance": 124
+          },
+          {
+            "par": 4,
+            "hcp": 3,
+            "distance": 348
+          },
+          {
+            "par": 4,
+            "hcp": 15,
+            "distance": 358
+          }
+        ]
+      },
+      {
+        "name": "서",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 17,
+            "distance": 327
+          },
+          {
+            "par": 3,
+            "hcp": 3,
+            "distance": 136
+          },
+          {
+            "par": 4,
+            "hcp": 11,
+            "distance": 336
+          },
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": 342
+          },
+          {
+            "par": 5,
+            "hcp": 15,
+            "distance": 443
+          },
+          {
+            "par": 3,
+            "hcp": 9,
+            "distance": 151
+          },
+          {
+            "par": 4,
+            "hcp": 5,
+            "distance": 341
+          },
+          {
+            "par": 4,
+            "hcp": 13,
+            "distance": 285
+          },
+          {
+            "par": 5,
+            "hcp": 7,
+            "distance": 544
+          }
+        ]
+      },
+      {
+        "name": "남",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 17,
+            "distance": 309
+          },
+          {
+            "par": 4,
+            "hcp": 7,
+            "distance": 300
+          },
+          {
+            "par": 3,
+            "hcp": 5,
+            "distance": 177
+          },
+          {
+            "par": 4,
+            "hcp": 15,
+            "distance": 346
+          },
+          {
+            "par": 5,
+            "hcp": 9,
+            "distance": 486
+          },
+          {
+            "par": 4,
+            "hcp": 11,
+            "distance": 346
+          },
+          {
+            "par": 3,
+            "hcp": 3,
+            "distance": 160
+          },
+          {
+            "par": 5,
+            "hcp": 13,
+            "distance": 476
+          },
+          {
+            "par": 5,
+            "hcp": 1,
+            "distance": 324
+          }
+        ]
+      }
+    ],
+    "source": "golfpass 스코어카드 (White I) · 북 코스는 정보 없음",
+    "verified": false
+  },
+  {
+    "id": "hyundai-the-links",
+    "name": "현대더링스CC",
+    "aliases": [
+      "현대더링스",
+      "더링스CC",
+      "더링스",
+      "Hyundai The Links Country Club"
+    ],
+    "region": "충남 태안",
+    "address": "충남 태안군",
+    "nines": [
+      {
+        "name": "A코스 OUT",
+        "holes": [
+          {
+            "par": 5,
+            "hcp": 7,
+            "distance": 470
+          },
+          {
+            "par": 4,
+            "hcp": 5,
+            "distance": 350
+          },
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": 315
+          },
+          {
+            "par": 3,
+            "hcp": 11,
+            "distance": 120
+          },
+          {
+            "par": 4,
+            "hcp": 15,
+            "distance": 320
+          },
+          {
+            "par": 4,
+            "hcp": 13,
+            "distance": 345
+          },
+          {
+            "par": 5,
+            "hcp": 3,
+            "distance": 515
+          },
+          {
+            "par": 3,
+            "hcp": 17,
+            "distance": 145
+          },
+          {
+            "par": 4,
+            "hcp": 9,
+            "distance": 325
+          }
+        ]
+      },
+      {
+        "name": "A코스 IN",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 10,
+            "distance": 340
+          },
+          {
+            "par": 5,
+            "hcp": 2,
+            "distance": 510
+          },
+          {
+            "par": 4,
+            "hcp": 4,
+            "distance": 350
+          },
+          {
+            "par": 3,
+            "hcp": 6,
+            "distance": 125
+          },
+          {
+            "par": 4,
+            "hcp": 16,
+            "distance": 315
+          },
+          {
+            "par": 4,
+            "hcp": 14,
+            "distance": 310
+          },
+          {
+            "par": 5,
+            "hcp": 8,
+            "distance": 495
+          },
+          {
+            "par": 3,
+            "hcp": 18,
+            "distance": 120
+          },
+          {
+            "par": 4,
+            "hcp": 12,
+            "distance": 305
+          }
+        ]
+      },
+      {
+        "name": "B코스 OUT",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": 320
+          },
+          {
+            "par": 5,
+            "hcp": 5,
+            "distance": 440
+          },
+          {
+            "par": 4,
+            "hcp": 3,
+            "distance": 255
+          },
+          {
+            "par": 3,
+            "hcp": 15,
+            "distance": 140
+          },
+          {
+            "par": 5,
+            "hcp": 17,
+            "distance": 470
+          },
+          {
+            "par": 4,
+            "hcp": 9,
+            "distance": 295
+          },
+          {
+            "par": 3,
+            "hcp": 7,
+            "distance": 145
+          },
+          {
+            "par": 4,
+            "hcp": 11,
+            "distance": 335
+          },
+          {
+            "par": 4,
+            "hcp": 13,
+            "distance": 340
+          }
+        ]
+      },
+      {
+        "name": "B코스 IN",
+        "holes": [
+          {
+            "par": 5,
+            "hcp": 2,
+            "distance": 435
+          },
+          {
+            "par": 4,
+            "hcp": 6,
+            "distance": 340
+          },
+          {
+            "par": 3,
+            "hcp": 4,
+            "distance": 145
+          },
+          {
+            "par": 4,
+            "hcp": 16,
+            "distance": 335
+          },
+          {
+            "par": 4,
+            "hcp": 18,
+            "distance": 330
+          },
+          {
+            "par": 3,
+            "hcp": 10,
+            "distance": 110
+          },
+          {
+            "par": 5,
+            "hcp": 8,
+            "distance": 455
+          },
+          {
+            "par": 4,
+            "hcp": 12,
+            "distance": 335
+          },
+          {
+            "par": 4,
+            "hcp": 14,
+            "distance": 390
+          }
+        ]
+      }
+    ],
+    "source": "golfpass 스코어카드 (White)",
+    "verified": false
+  },
+  {
+    "id": "sollago-cc",
+    "name": "솔라고CC",
+    "aliases": [
+      "솔라고",
+      "솔라고컨트리클럽",
+      "현대솔라고",
+      "Sollago Country Club"
+    ],
+    "region": "충남 태안",
+    "address": "충남 태안군 남면",
+    "latitude": 36.6934,
+    "longitude": 126.3222,
+    "nines": [
+      {
+        "name": "솔 OUT",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": 326
+          },
+          {
+            "par": 5,
+            "hcp": 3,
+            "distance": 465
+          },
+          {
+            "par": 3,
+            "hcp": 5,
+            "distance": 155
+          },
+          {
+            "par": 4,
+            "hcp": 7,
+            "distance": 317
+          },
+          {
+            "par": 4,
+            "hcp": 9,
+            "distance": 335
+          },
+          {
+            "par": 4,
+            "hcp": 11,
+            "distance": 336
+          },
+          {
+            "par": 4,
+            "hcp": 13,
+            "distance": 343
+          },
+          {
+            "par": 3,
+            "hcp": 15,
+            "distance": 143
+          },
+          {
+            "par": 5,
+            "hcp": 17,
+            "distance": 433
+          }
+        ]
+      },
+      {
+        "name": "솔 IN",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 2,
+            "distance": 308
+          },
+          {
+            "par": 5,
+            "hcp": 4,
+            "distance": 487
+          },
+          {
+            "par": 4,
+            "hcp": 6,
+            "distance": 328
+          },
+          {
+            "par": 4,
+            "hcp": 8,
+            "distance": 343
+          },
+          {
+            "par": 3,
+            "hcp": 10,
+            "distance": 128
+          },
+          {
+            "par": 5,
+            "hcp": 12,
+            "distance": 491
+          },
+          {
+            "par": 3,
+            "hcp": 14,
+            "distance": 157
+          },
+          {
+            "par": 4,
+            "hcp": 16,
+            "distance": 327
+          },
+          {
+            "par": 4,
+            "hcp": 18,
+            "distance": 334
+          }
+        ]
+      },
+      {
+        "name": "라고 OUT",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": 318
+          },
+          {
+            "par": 4,
+            "hcp": 3,
+            "distance": 332
+          },
+          {
+            "par": 3,
+            "hcp": 5,
+            "distance": 126
+          },
+          {
+            "par": 5,
+            "hcp": 7,
+            "distance": 437
+          },
+          {
+            "par": 4,
+            "hcp": 9,
+            "distance": 322
+          },
+          {
+            "par": 4,
+            "hcp": 11,
+            "distance": 338
+          },
+          {
+            "par": 3,
+            "hcp": 13,
+            "distance": 150
+          },
+          {
+            "par": 5,
+            "hcp": 15,
+            "distance": 473
+          },
+          {
+            "par": 4,
+            "hcp": 17,
+            "distance": 321
+          }
+        ]
+      },
+      {
+        "name": "라고 IN",
+        "holes": [
+          {
+            "par": 5,
+            "hcp": 2,
+            "distance": 407
+          },
+          {
+            "par": 4,
+            "hcp": 4,
+            "distance": 328
+          },
+          {
+            "par": 4,
+            "hcp": 6,
+            "distance": 333
+          },
+          {
+            "par": 3,
+            "hcp": 8,
+            "distance": 143
+          },
+          {
+            "par": 4,
+            "hcp": 10,
+            "distance": 298
+          },
+          {
+            "par": 5,
+            "hcp": 12,
+            "distance": 464
+          },
+          {
+            "par": 4,
+            "hcp": 14,
+            "distance": 316
+          },
+          {
+            "par": 3,
+            "hcp": 16,
+            "distance": 160
+          },
+          {
+            "par": 4,
+            "hcp": 18,
+            "distance": 361
+          }
+        ]
+      }
+    ],
+    "source": "golfpass 스코어카드 (White)",
+    "verified": false
+  },
+  {
+    "id": "chunryong-cc",
+    "name": "천룡CC",
+    "aliases": [
+      "천룡",
+      "천룡컨트리클럽",
+      "Chun Ryong Country Club"
+    ],
+    "region": "충북 진천",
+    "address": "충북 진천군 초평면",
+    "latitude": 36.9486,
+    "longitude": 127.3881,
+    "nines": [
+      {
+        "name": "골드드래곤",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 11,
+            "distance": 326
+          },
+          {
+            "par": 3,
+            "hcp": 15,
+            "distance": 104
+          },
+          {
+            "par": 5,
+            "hcp": 1,
+            "distance": 472
+          },
+          {
+            "par": 4,
+            "hcp": 9,
+            "distance": 294
+          },
+          {
+            "par": 4,
+            "hcp": 7,
+            "distance": 295
+          },
+          {
+            "par": 3,
+            "hcp": 13,
+            "distance": 124
+          },
+          {
+            "par": 4,
+            "hcp": 5,
+            "distance": 336
+          },
+          {
+            "par": 4,
+            "hcp": 3,
+            "distance": 315
+          },
+          {
+            "par": 5,
+            "hcp": 17,
+            "distance": 428
+          }
+        ]
+      },
+      {
+        "name": "블루드래곤",
+        "holes": [
+          {
+            "par": 5,
+            "hcp": 17,
+            "distance": 426
+          },
+          {
+            "par": 4,
+            "hcp": 15,
+            "distance": 315
+          },
+          {
+            "par": 4,
+            "hcp": 5,
+            "distance": 379
+          },
+          {
+            "par": 3,
+            "hcp": 11,
+            "distance": 164
+          },
+          {
+            "par": 4,
+            "hcp": 13,
+            "distance": 313
+          },
+          {
+            "par": 5,
+            "hcp": 7,
+            "distance": 466
+          },
+          {
+            "par": 3,
+            "hcp": 3,
+            "distance": 162
+          },
+          {
+            "par": 4,
+            "hcp": 9,
+            "distance": 335
+          },
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": 353
+          }
+        ]
+      },
+      {
+        "name": "블랙드래곤",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": 358
+          },
+          {
+            "par": 4,
+            "hcp": 3,
+            "distance": 336
+          },
+          {
+            "par": 5,
+            "hcp": 17,
+            "distance": 433
+          },
+          {
+            "par": 3,
+            "hcp": 15,
+            "distance": 144
+          },
+          {
+            "par": 4,
+            "hcp": 5,
+            "distance": 346
+          },
+          {
+            "par": 5,
+            "hcp": 13,
+            "distance": 451
+          },
+          {
+            "par": 4,
+            "hcp": 11,
+            "distance": 323
+          },
+          {
+            "par": 3,
+            "hcp": 7,
+            "distance": 147
+          },
+          {
+            "par": 4,
+            "hcp": 9,
+            "distance": 316
+          }
+        ]
+      }
+    ],
+    "source": "golfpass 스코어카드 (White) · 블루·블랙 파는 거리로 추정",
+    "verified": false
+  },
+  {
+    "id": "pinestone-cc",
+    "name": "파인스톤CC",
+    "aliases": [
+      "파인스톤컨트리클럽",
+      "파인스톤 CC",
+      "The Pinestone Country Club",
+      "Pine Stone Country Club"
+    ],
+    "region": "충남 당진",
+    "address": "충남 당진시 송산면 무수들길 90",
+    "nines": [
+      {
+        "name": "OUT",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 9,
+            "distance": 379
+          },
+          {
+            "par": 3,
+            "hcp": 7,
+            "distance": 166
+          },
+          {
+            "par": 4,
+            "hcp": 1,
+            "distance": 389
+          },
+          {
+            "par": 5,
+            "hcp": 3,
+            "distance": 476
+          },
+          {
+            "par": 4,
+            "hcp": 13,
+            "distance": 336
+          },
+          {
+            "par": 4,
+            "hcp": 5,
+            "distance": 358
+          },
+          {
+            "par": 3,
+            "hcp": 17,
+            "distance": 167
+          },
+          {
+            "par": 5,
+            "hcp": 15,
+            "distance": 459
+          },
+          {
+            "par": 4,
+            "hcp": 11,
+            "distance": 364
+          }
+        ]
+      },
+      {
+        "name": "IN",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 10,
+            "distance": 379
+          },
+          {
+            "par": 4,
+            "hcp": 12,
+            "distance": 349
+          },
+          {
+            "par": 3,
+            "hcp": 14,
+            "distance": 171
+          },
+          {
+            "par": 5,
+            "hcp": 4,
+            "distance": 495
+          },
+          {
+            "par": 4,
+            "hcp": 2,
+            "distance": 357
+          },
+          {
+            "par": 4,
+            "hcp": 8,
+            "distance": 343
+          },
+          {
+            "par": 4,
+            "hcp": 6,
+            "distance": 362
+          },
+          {
+            "par": 3,
+            "hcp": 18,
+            "distance": 120
+          },
+          {
+            "par": 5,
+            "hcp": 16,
+            "distance": 474
+          }
+        ]
+      }
+    ],
+    "source": "golfpass·Hole19 스코어카드 (파·핸디캡 두 출처 일치, 거리는 golfpass 화이트 m)",
+    "verified": false
+  },
+  {
+    "id": "allday-imperial-lake",
+    "name": "올데이임페리얼레이크CC",
+    "aliases": [
+      "임페리얼레이크CC",
+      "임페리얼레이크",
+      "올데이 임페리얼레이크",
+      "All'Day Imperial Lake",
+      "Imperial Lake Country Club"
+    ],
+    "region": "충북 충주",
+    "address": "충북 충주시 금가면 다래울길 52",
+    "nines": [
+      {
+        "name": "OUT",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 18
+          },
+          {
+            "par": 4,
+            "hcp": 16
+          },
+          {
+            "par": 4,
+            "hcp": 6
+          },
+          {
+            "par": 3,
+            "hcp": 12
+          },
+          {
+            "par": 5,
+            "hcp": 4
+          },
+          {
+            "par": 3,
+            "hcp": 8
+          },
+          {
+            "par": 5,
+            "hcp": 10
+          },
+          {
+            "par": 4,
+            "hcp": 2
+          },
+          {
+            "par": 4,
+            "hcp": 14
+          }
+        ]
+      },
+      {
+        "name": "IN",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 9
+          },
+          {
+            "par": 3,
+            "hcp": 17
+          },
+          {
+            "par": 4,
+            "hcp": 1
+          },
+          {
+            "par": 5,
+            "hcp": 5
+          },
+          {
+            "par": 4,
+            "hcp": 13
+          },
+          {
+            "par": 5,
+            "hcp": 7
+          },
+          {
+            "par": 4,
+            "hcp": 3
+          },
+          {
+            "par": 3,
+            "hcp": 15
+          },
+          {
+            "par": 4,
+            "hcp": 11
+          }
+        ]
+      }
+    ],
+    "source": "golfpass·Hole19 스코어카드 (파·핸디캡 두 출처 일치, 거리는 단위가 불확실해 비워 둠)",
+    "verified": false
+  },
+  {
+    "id": "seosansoo",
+    "name": "서산수골프앤리조트",
+    "aliases": [
+      "서산수CC",
+      "서산수",
+      "서산수 골프&리조트",
+      "Seosan Soo Golf & Resort",
+      "Seosansoo Golf & Resort"
+    ],
+    "region": "충남 서산",
+    "address": "충남 서산시 대산읍 삼길포7로 6",
+    "nines": [
+      {
+        "name": "OUT",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 11
+          },
+          {
+            "par": 5,
+            "hcp": 3
+          },
+          {
+            "par": 4,
+            "hcp": 1
+          },
+          {
+            "par": 4,
+            "hcp": 9
+          },
+          {
+            "par": 3,
+            "hcp": 17
+          },
+          {
+            "par": 4,
+            "hcp": 13
+          },
+          {
+            "par": 4,
+            "hcp": 5
+          },
+          {
+            "par": 3,
+            "hcp": 15
+          },
+          {
+            "par": 5,
+            "hcp": 7
+          }
+        ]
+      },
+      {
+        "name": "IN",
+        "holes": [
+          {
+            "par": 4,
+            "hcp": 18
+          },
+          {
+            "par": 4,
+            "hcp": 2
+          },
+          {
+            "par": 5,
+            "hcp": 6
+          },
+          {
+            "par": 3,
+            "hcp": 14
+          },
+          {
+            "par": 4,
+            "hcp": 4
+          },
+          {
+            "par": 5,
+            "hcp": 8
+          },
+          {
+            "par": 3,
+            "hcp": 10
+          },
+          {
+            "par": 4,
+            "hcp": 16
+          },
+          {
+            "par": 4,
+            "hcp": 12
+          }
+        ]
+      }
+    ],
+    "source": "golfpass·Hole19 스코어카드 (파·핸디캡 두 출처 일치, 거리는 단위가 불확실해 비워 둠)",
+    "verified": false
+  },
+  {
+    "id": "sg-arumdaun",
+    "name": "SG아름다운CC",
+    "aliases": [
+      "아름다운CC",
+      "아름다운골프앤리조트",
+      "SG아름다운골프앤리조트",
+      "SG Arumdaun Golf & Resort",
+      "Arumdaun Golf Club"
+    ],
+    "region": "충남 아산",
+    "address": "충남 아산시 영인면 영인산로 440",
+    "nines": [
+      {
+        "name": "힐",
+        "holes": [
+          {
+            "par": 4
+          },
+          {
+            "par": 4
+          },
+          {
+            "par": 3
+          },
+          {
+            "par": 4
+          },
+          {
+            "par": 5
+          },
+          {
+            "par": 3
+          },
+          {
+            "par": 4
+          },
+          {
+            "par": 5
+          },
+          {
+            "par": 4
+          }
+        ]
+      },
+      {
+        "name": "레이크",
+        "holes": [
+          {
+            "par": 4
+          },
+          {
+            "par": 4
+          },
+          {
+            "par": 4
+          },
+          {
+            "par": 5
+          },
+          {
+            "par": 3
+          },
+          {
+            "par": 4
+          },
+          {
+            "par": 3
+          },
+          {
+            "par": 4
+          },
+          {
+            "par": 5
+          }
+        ]
+      }
+    ],
+    "source": "golfpass·Hole19 스코어카드 (파 두 출처 일치. 핸디캡은 출처가 엇갈려 비워 둠. 락 코스는 미확인)",
+    "verified": false
+  },
+  {
+    "id": "maron-newday",
+    "name": "마론뉴데이CC",
+    "aliases": [
+      "마론뉴데이",
+      "마론 뉴데이 컨트리클럽",
+      "Maron New Day Country Club"
+    ],
+    "region": "충남 천안",
+    "address": "충남 천안시 동남구 북면 납안5길 74",
+    "nines": [
+      {
+        "name": "OUT",
+        "holes": [
+          {
+            "par": 4
+          },
+          {
+            "par": 5
+          },
+          {
+            "par": 4
+          },
+          {
+            "par": 3
+          },
+          {
+            "par": 4
+          },
+          {
+            "par": 3
+          },
+          {
+            "par": 4
+          },
+          {
+            "par": 5
+          },
+          {
+            "par": 4
+          }
+        ]
+      },
+      {
+        "name": "IN",
+        "holes": [
+          {
+            "par": 4
+          },
+          {
+            "par": 4
+          },
+          {
+            "par": 5
+          },
+          {
+            "par": 4
+          },
+          {
+            "par": 3
+          },
+          {
+            "par": 5
+          },
+          {
+            "par": 4
+          },
+          {
+            "par": 3
+          },
+          {
+            "par": 4
+          }
+        ]
+      }
+    ],
+    "source": "golfpass·Hole19 스코어카드 (파 두 출처 일치. 핸디캡은 출처가 엇갈려 비워 둠)",
+    "verified": false
+  }
+]

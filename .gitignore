@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# Xcode — 개인 설정·빌드 결과물 (저장소에 올리지 않음)
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.xcscmblueprint
+*.xccheckout
+
+# Swift Package Manager 캐시
+.swiftpm/
+.build/
+
+# 스윙 데이터 다운로드 도구 — 비밀키와 받은 데이터는 올리지 않음
+Tools/serviceAccount.json
+Tools/SwingDownloads/
+
+# 테스트 빌드 결과물
+VirdieTests/.build/
+Tools/rules-test/node_modules/
+Tools/rules-test/*.log
+Tools/rules-test/firebase-debug.log
+Tools/rules-test/firestore.rules
+
+# Firebase 설정(비공개). GoogleService-Info.example.plist 를 복사해 사용
+Virdie/GoogleService-Info.plist

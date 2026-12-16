@@ -1,0 +1,131 @@
+# Virdie 버전 관리 (iOS + Android 공통)
+#
+#   ① 버전 검사  — 모든 푸시·PR: iOS 3개 타깃과 Android 앱·워치 모듈의 버전/빌드 번호가 같은지 (Tools/version.sh check)
+#   ② 릴리스 기록 — main 푸시:
+#        · 새 버전이면 (태그 vX.Y-bN 이 아직 없으면) 태그 + GitHub 릴리스를 만들고 지난 버전 이후 커밋 목록을 노트로 붙임
+#        · 버전이 그대로면 "다음 버전 (미배포)" 초안 릴리스에 쌓인 커밋 목록을 갱신 (태그·코드는 건드리지 않음)
+#   ③ 버전 올리기 — Actions 탭에서 수동 실행할 때만: 모든 곳의 버전을 올린 브랜치 + PR 생성 (main 에 직접 커밋하지 않음)
+#
+# 버전 값을 자동으로 바꾸는 일은 ③을 직접 눌렀을 때뿐. ①② 는 읽기·기록만 함.
+# 비밀값(secrets)은 쓰지 않음 (GitHub 이 주는 GITHUB_TOKEN 만). 외부 액션은 커밋 SHA 로 고정.
+name: Version
+
+on:
+  push:
+    branches: ['**']
+    tags-ignore: ['**']
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      bump:
+        description: '올릴 부분 (build: 1.2 (1)→1.2 (2), patch: →1.2.1, minor: →1.3, major: →2.0)'
+        type: choice
+        options: [build, patch, minor, major]
+        default: build
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: ① 버전 검사
+    if: github.event_name != 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: version.sh check
+        run: |
+          Tools/version.sh check
+          echo "### 버전 $(Tools/version.sh show)" >> "$GITHUB_STEP_SUMMARY"
+
+  release:
+    name: ② 릴리스 기록
+    needs: check
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    concurrency:
+      group: version-release
+      cancel-in-progress: false
+    env:
+      GH_TOKEN: ${{ github.token }}
+      DRAFT_TAG: next
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: 태그·릴리스 만들기 또는 초안 갱신
+        run: |
+          set -euo pipefail
+          VER="$(Tools/version.sh show)"
+          TAG="$(Tools/version.sh tag)"
+          PREV="$(git describe --tags --abbrev=0 --match 'v*' HEAD 2>/dev/null || true)"
+
+          notes() { # $1 = 이전 태그 (없으면 처음부터)
+            local range="${1:+$1..}HEAD"
+            echo "## 변경 사항"
+            git log --no-merges -n 200 --format='- %s (%h)' "$range"
+            [[ -n "$1" ]] && echo && echo "**전체 비교**: https://github.com/${GITHUB_REPOSITORY}/compare/$1...${GITHUB_SHA::7}"
+            echo
+            echo "iOS / Android 공통 버전 $VER · 커밋 ${GITHUB_SHA::7}"
+          }
+
+          if git rev-parse -q --verify "refs/tags/$TAG" >/dev/null; then
+            # 버전은 그대로 — 다음 버전 초안에 커밋 목록만 갱신
+            notes "$TAG" > notes.md
+            if [[ "$(git rev-list --count "$TAG..HEAD")" == 0 ]]; then
+              echo "$TAG 이후 새 커밋 없음"; exit 0
+            fi
+            if gh release view "$DRAFT_TAG" >/dev/null 2>&1; then
+              gh release edit "$DRAFT_TAG" --draft --notes-file notes.md
+            else
+              gh release create "$DRAFT_TAG" --draft --title "다음 버전 (미배포, $TAG 이후)" --notes-file notes.md
+            fi
+            echo "### $TAG 이후 커밋 $(git rev-list --count "$TAG..HEAD")개 → 초안 릴리스 갱신" >> "$GITHUB_STEP_SUMMARY"
+          else
+            # 새 버전 — 태그 + 릴리스
+            notes "$PREV" > notes.md
+            gh release create "$TAG" --target "$GITHUB_SHA" --title "Virdie $VER" --notes-file notes.md --latest
+            gh release delete "$DRAFT_TAG" --yes 2>/dev/null || true
+            echo "### 새 릴리스 $TAG 생성" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+  bump:
+    name: ③ 버전 올리기 (PR)
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      KIND: ${{ inputs.bump }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: 버전 올리고 PR 열기
+        run: |
+          set -euo pipefail
+          OLD="$(Tools/version.sh show)"
+          Tools/version.sh bump "$KIND"
+          NEW="$(Tools/version.sh show)"
+          BRANCH="version/$(Tools/version.sh tag)"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git switch -c "$BRANCH"
+          git commit -am "Bump version $OLD → $NEW"
+          git push origin "$BRANCH"
+          if gh pr create --base "${GITHUB_REF_NAME}" --head "$BRANCH" \
+               --title "버전 올리기: $OLD → $NEW" \
+               --body "Tools/version.sh bump $KIND 로 iOS·Android 버전을 함께 올렸어요. 머지하면 Version 워크플로가 태그와 릴리스를 만듭니다."; then
+            echo "### PR 생성: $OLD → $NEW" >> "$GITHUB_STEP_SUMMARY"
+          else
+            # 저장소 설정에서 Actions 의 PR 생성이 꺼져 있으면 여기로 옴
+            echo "### 브랜치 $BRANCH 푸시됨 — PR 은 직접 열어 주세요: https://github.com/${GITHUB_REPOSITORY}/compare/${GITHUB_REF_NAME}...$BRANCH" >> "$GITHUB_STEP_SUMMARY"
+          fi
